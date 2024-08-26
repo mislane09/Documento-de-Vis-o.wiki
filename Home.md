@@ -17,4 +17,10 @@
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível.
 
+**Responsabilidade**; devolver()-Retirar a posse da chave de um usuário.
+- Informar a hora e data da posse da chave.
+- Verificar se a chave existe.
+- Retirada da chave para disponível. 
+- Informar quem devolveu a chave.
+
   
