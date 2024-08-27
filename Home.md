@@ -14,13 +14,27 @@
 - Criar objeto chave.
 - Verificar se a chave esta disponível.
 - Verificar se o usuário tem autorização.
+- Validar usuário com senha.
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível.
 
 **Responsabilidade**; devolver()-Retirar a posse da chave de um usuário.
 - Informar a hora e data da posse da chave.
+- Add a data de devolução da chave.
+- Mudar a chave para disponível.
 - Verificar se a chave existe.
-- Retirada da chave para disponível. 
-- Informar quem devolveu a chave.
 
-  
+**Responsabilidade**; emAberto() -Pesquisar a posse das chaves.
+- Se uma chave for informado, Verificar se a chave existe.
+- Exibir os dados do Usuário que esta com a chave.
+- Caso contrario, se um usuário for informado, Verificar se esse usuário existe.
+- Exibir os dados da Chave que esta de posse do usuário.
+
+**Responsabilidade**; emAberto() -Lista todas as chaves não devolvidas.
+
+
+**Responsabilidade**; notificacao() -Gerar notificacao para todos os usuários.
+
+
+**Responsabilidade**; transferir() -Transferir a posse de uma chave para outro usuário.
+
