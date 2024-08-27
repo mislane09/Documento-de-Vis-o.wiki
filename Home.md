@@ -31,10 +31,11 @@
 - Exibir os dados da Chave que esta de posse do usuário.
 
 **Responsabilidade**; emAberto() -Lista todas as chaves não devolvidas.
-
+- Filtrar as posses que não tem data de devolução registradas.
+- Retornar as posses que estão em aberto.
 
 **Responsabilidade**; notificacao() -Gerar notificacao para todos os usuários.
-
+- 
 
 **Responsabilidade**; transferir() -Transferir a posse de uma chave para outro usuário.
-
+-
