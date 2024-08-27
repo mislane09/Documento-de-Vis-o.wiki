@@ -35,7 +35,10 @@
 - Retornar as posses que estão em aberto.
 
 **Responsabilidade**; notificacao() -Gerar notificacao para todos os usuários.
-- 
+- Verificar data de devolucao
+- Verificar a posse das chaves em aberto.
 
 **Responsabilidade**; transferir() -Transferir a posse de uma chave para outro usuário.
--
+- Mudar a posse da chave do antigo Usuário para novo usuário
+- Informar data e hora da entrega.
+- Verificar lista de posses das chaves.
